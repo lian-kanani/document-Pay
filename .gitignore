@@ -1,0 +1,12 @@
+#Qt file
+/build/
+*.user
+
+# Compiled outputs
+*.exe
+*.o
+*.obj
+
+# IDEs
+.vs/
+.vscode/
